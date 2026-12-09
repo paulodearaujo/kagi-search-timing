@@ -1,0 +1,9 @@
+payload_bytes,payload_kind,gzip_ms,gzip_sync_flush_ms,identity_ms
+512,repetitive,109,1,0
+512,random,102,1,1
+4096,repetitive,102,1,0
+4096,random,101,1,0
+16384,repetitive,102,1,0
+16384,random,125,3,1
+65536,repetitive,103,1,2
+65536,random,109,4,1
